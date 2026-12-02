@@ -1,0 +1,17 @@
+# Données et sorties (non versionnées)
+*.csv
+*.csv.gz
+figures_script1/
+figures_script2/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Système
+.DS_Store
+Thumbs.db
