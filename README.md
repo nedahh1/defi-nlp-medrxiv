@@ -4,8 +4,6 @@ Deux problèmes de classification de textes sur des abstracts de preprints médi
 déposés sur [medRxiv](https://www.medrxiv.org/). Pour chacun, on compare une approche de
 machine learning classique (script 1) et une approche par modèle de langage neuronal (script 2).
 
-Auteure : **Nedah ASAS**
-
 | | Projet 1 : discipline | Projet 2 : humain ou IA |
 |---|---|---|
 | Question | Dans quelle discipline (16 classes) le preprint a-t-il été déposé ? | L'abstract a-t-il été écrit par un humain ou généré par un LLM ? |
