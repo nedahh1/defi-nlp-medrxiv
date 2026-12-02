@@ -31,13 +31,19 @@ comparaison à jeu égal se trouve dans chaque script 2 (voir les README des pro
 └── requirements.txt
 ```
 
-## Reproduire
+## Exécuter les notebooks
 
-```bash
-pip install -r requirements.txt
-python -m spacy download en_core_web_sm
-```
+Les notebooks ont été exécutés sur **Google Colab**.
 
-Place les fichiers de données dans le dossier de chaque projet (voir [`data/README.md`](data/README.md)),
-puis lance le script 1 avant le script 2. Les scripts 2 ont besoin d'un GPU : ils ont été exécutés
-sur Google Colab.
+1. Ouvrir le notebook dans Colab : *Fichier > Importer un notebook*.
+2. Importer les fichiers de données du projet dans Colab (icône dossier à gauche). La liste des
+   fichiers se trouve dans [`data/README.md`](data/README.md) ; ils ne sont pas inclus dans ce dépôt.
+3. Pour les scripts 2 (PubMedBERT, RoBERTa), activer un GPU : *Exécution > Modifier le type
+   d'exécution > GPU*. Sans GPU, l'entraînement est beaucoup trop lent.
+4. Projet 2 uniquement : exécuter le script 1 avant le script 2. Le script 2 relit le fichier
+   `probas_hors_pli_script1.csv` produit par le script 1 pour comparer les deux méthodes sur les
+   mêmes abstracts. Sans ce fichier, il fonctionne quand même, mais sans cette comparaison.
+
+Les bibliothèques nécessaires sont déjà installées sur Colab, ou installées par le notebook lui-même.
+Pour exécuter les notebooks sur son propre ordinateur, la liste est dans
+[`requirements.txt`](requirements.txt).
